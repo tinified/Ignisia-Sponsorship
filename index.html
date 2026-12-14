@@ -1343,7 +1343,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
-    <!-- Custom Image Cursor -->
+  <!-- Custom Image Cursor -->
   <style>
     .custom-cursor {
       display: none;
@@ -1354,24 +1354,22 @@
       height: 38px;
       object-fit: contain;
       pointer-events: none;
-      z-index: 9999;
+      z-index: 99999;
       opacity: 0;
       transform: translate3d(-100px, -100px, 0);
       transition: opacity 0.18s ease, width 0.16s ease, height 0.16s ease, filter 0.16s ease;
       filter: drop-shadow(0 6px 14px rgba(15, 5, 35, 0.45));
     }
-    @media (hover: hover) and (pointer: fine) {
-      body.has-custom-cursor,
-      body.has-custom-cursor * { cursor: none !important; }
-      body.has-custom-cursor .custom-cursor { display: block; }
-      body.has-custom-cursor .custom-cursor.is-visible { opacity: 1; }
-      body.has-custom-cursor .custom-cursor.is-hovering {
-        width: 46px;
-        height: 46px;
-        filter: drop-shadow(0 8px 20px rgba(117, 81, 255, 0.65));
-      }
-      body.has-custom-cursor .custom-cursor.is-pressed { width: 32px; height: 32px; }
+    body.has-custom-cursor,
+    body.has-custom-cursor * { cursor: none !important; }
+    body.has-custom-cursor .custom-cursor { display: block; }
+    body.has-custom-cursor .custom-cursor.is-visible { opacity: 1; }
+    body.has-custom-cursor .custom-cursor.is-hovering {
+      width: 46px;
+      height: 46px;
+      filter: drop-shadow(0 8px 20px rgba(117, 81, 255, 0.65));
     }
+    body.has-custom-cursor .custom-cursor.is-pressed { width: 32px; height: 32px; }
   </style>
   <img
     id="customCursor"
@@ -1384,13 +1382,15 @@
   <script>
     (function () {
       const c = document.getElementById('customCursor');
-      if (!c || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-      let on = false, raf = false, x = -100, y = -100;
-      const enable = () => { if (!on && c.naturalWidth) { on = true; document.body.classList.add('has-custom-cursor'); } };
-      if (c.complete && c.naturalWidth > 0) enable();
-      else c.addEventListener('load', enable);
-      document.addEventListener('mousemove', (e) => {
-        if (!on) return;
+      if (!c) return;
+      let loaded = false, on = false, raf = false, x = -100, y = -100;
+      const mark = () => { if (c.naturalWidth > 0) loaded = true; };
+      if (c.complete) mark(); else c.addEventListener('load', mark);
+      document.addEventListener('pointermove', (e) => {
+        if (e.pointerType === 'touch') return;
+        if (!loaded && c.complete && c.naturalWidth > 0) loaded = true;
+        if (!loaded) return;
+        if (!on) { on = true; document.body.classList.add('has-custom-cursor'); }
         x = e.clientX; y = e.clientY;
         c.classList.add('is-visible');
         if (!raf) {
