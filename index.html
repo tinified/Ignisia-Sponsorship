@@ -1343,5 +1343,67 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
+    <!-- Custom Image Cursor -->
+  <style>
+    .custom-cursor {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 38px;
+      height: 38px;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0;
+      transform: translate3d(-100px, -100px, 0);
+      transition: opacity 0.18s ease, width 0.16s ease, height 0.16s ease, filter 0.16s ease;
+      filter: drop-shadow(0 6px 14px rgba(15, 5, 35, 0.45));
+    }
+    @media (hover: hover) and (pointer: fine) {
+      body.has-custom-cursor,
+      body.has-custom-cursor * { cursor: none !important; }
+      body.has-custom-cursor .custom-cursor { display: block; }
+      body.has-custom-cursor .custom-cursor.is-visible { opacity: 1; }
+      body.has-custom-cursor .custom-cursor.is-hovering {
+        width: 46px;
+        height: 46px;
+        filter: drop-shadow(0 8px 20px rgba(117, 81, 255, 0.65));
+      }
+      body.has-custom-cursor .custom-cursor.is-pressed { width: 32px; height: 32px; }
+    }
+  </style>
+  <img
+    id="customCursor"
+    class="custom-cursor"
+    src="cursor.png"
+    onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='assets/cursor.png';}"
+    alt=""
+    aria-hidden="true"
+  />
+  <script>
+    (function () {
+      const c = document.getElementById('customCursor');
+      if (!c || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+      let on = false, raf = false, x = -100, y = -100;
+      const enable = () => { if (!on && c.naturalWidth) { on = true; document.body.classList.add('has-custom-cursor'); } };
+      if (c.complete && c.naturalWidth > 0) enable();
+      else c.addEventListener('load', enable);
+      document.addEventListener('mousemove', (e) => {
+        if (!on) return;
+        x = e.clientX; y = e.clientY;
+        c.classList.add('is-visible');
+        if (!raf) {
+          raf = true;
+          requestAnimationFrame(() => { raf = false; c.style.transform = `translate3d(${x - 4}px, ${y - 4}px, 0)`; });
+        }
+        const hit = e.target.closest('a, button, summary, input, select, textarea, [role="button"], .tier-col, .timeline-node, .filter-pill, .addon-pill');
+        c.classList.toggle('is-hovering', Boolean(hit));
+      });
+      document.addEventListener('mouseleave', () => c.classList.remove('is-visible'));
+      document.addEventListener('mousedown', () => { if (on) c.classList.add('is-pressed'); });
+      document.addEventListener('mouseup', () => c.classList.remove('is-pressed'));
+    })();
+  </script>
 </body>
 </html>
