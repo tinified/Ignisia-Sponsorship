@@ -620,7 +620,7 @@ function initCopyAndModal() {
       const org = (document.getElementById('orgInput')?.value || 'Partner').trim();
       const subject = encodeURIComponent(`Ignisia 2027 Sponsorship Inquiry – ${org}`);
       const body = encodeURIComponent(buildBriefText());
-      window.location.href = `mailto:ignisia@mitwpu.edu.in?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:tanviyedake2@gmail.com?subject=${subject}&body=${body}`;
       showToast('Opening your email client with pre-filled brief!');
       closeConciergeModal();
     });
