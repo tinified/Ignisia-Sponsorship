@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ignisia 2027 · Sponsorship Proposal | MIT-WPU International Tech Fest</title>
+  <meta
+    name="description"
+    content="Partner with MIT-WPU International Tech Fest – Ignisia 2027 (2–3 April 2027, Pune). 2,500+ registrants, 1,140 finalists, 7 competitions, ₹3,75,000 prize pool."
+  />
+
+  <!-- Fonts: Instrument Serif (Editorial Italic Contrast) + Plus Jakarta Sans + Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand-lockup" aria-label="Ignisia 2027 Home">
+        <img
+          class="brand-mark brand-mark-img"
+          src="assets/ignisia-logo.png"
+          onerror="this.onerror=null;this.src='ignisia-logo.png';"
+          alt="Ignisia Club Logo"
+          width="38"
+          height="38"
+        />
+        <div class="brand-text">
+          <span class="brand-name">Ignisia</span>
+          <span class="brand-tagline">Think · Build · Evolve</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#track-record">Track Record</a>
+        <a href="#competitions">Competitions</a>
+        <a href="#timeline">4-Month Reach</a>
+        <a href="#tiers">Sponsorship Tiers</a>
+        <a href="#in-kind">In-Kind &amp; ROI</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-deck-toggle" id="deckModeBtn" type="button" title="Switch between scroll view and click-through full-screen slide view">
+          <span class="deck-dot"></span>
+          <span id="deckModeLabel">Slide View</span>
+        </button>
+        <button class="btn btn-nav" id="openConciergeBtn" type="button">
+          <span>Partner With Us</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#track-record">Track Record</a>
+      <a href="#opportunity">The Opportunity</a>
+      <a href="#competitions">7 Competitions</a>
+      <a href="#timeline">4-Month Reach</a>
+      <a href="#tiers">Sponsorship Tiers</a>
+      <a href="#in-kind">In-Kind &amp; Impact</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: HERO (DARK COSMIC VIOLET + SILK RIBBON CANVAS)
+         ========================================================= -->
+    <section class="section-dark hero" id="hero">
+      <canvas class="silk-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-top-meta reveal">
+          <div class="eyebrow eyebrow-light">
+            <span class="eyebrow-pill"></span>
+            <span>SPONSORSHIP PROPOSAL · MIT-WPU PUNE</span>
+          </div>
+          <button type="button" class="uni-badge uni-logo-pill is-clickable" data-screen="org-mitwpu" title="Click to view MIT-WPU & Organisers">
+            <img
+              src="assets/mitwpu-logo.png"
+              onerror="this.onerror=null;this.src='mitwpu-logo.png';"
+              alt="Dr. Vishwanath Karad MIT World Peace University, Pune"
+              class="mitwpu-logo-img"
+            />
+          </button>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker reveal">MIT-WPU International Tech Fest</p>
+            <h1 class="hero-title reveal">
+              <span class="serif-italic gradient-title">Ignisia</span>
+              <span class="hero-year">2027</span>
+            </h1>
+            <p class="hero-subtitle reveal">
+              An international stage for the engineers your industry will hire next.
+            </p>
+
+            <div class="hero-pills reveal">
+              <button type="button" class="pill pill-accent is-clickable" data-screen="hero-dates">2–3 April 2027 ↗</button>
+              <button type="button" class="pill is-clickable" data-screen="org-mitwpu">MIT-WPU, Pune ↗</button>
+              <button type="button" class="pill is-clickable" data-screen="hero-competitions">7 competitions ↗</button>
+              <button type="button" class="pill is-clickable" data-screen="opp-finalists">1,140 finalists ↗</button>
+              <button type="button" class="pill is-clickable" data-screen="hero-prizepool">₹3,75,000 prize pool ↗</button>
+            </div>
+
+            <div class="hero-cta-row reveal">
+              <a href="#tiers" class="btn btn-primary btn-lg">
+                Explore Sponsorship Tiers
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M4 9H14M14 9L9.5 4.5M14 9L9.5 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#competitions" class="btn btn-ghost btn-lg">
+                Match Your Brand to a Track
+              </a>
+            </div>
+
+            <p class="hero-org reveal">
+              Organised by the <strong>Department of Polytechnic and Skill Development</strong>, Dr. Vishwanath Karad MIT World Peace University, Pune, with the support of <strong>Ignisia Club</strong>.
+            </p>
+          </div>
+
+          <!-- Interactive IGNIX 3D Mascot & Chrome Elements -->
+          <div class="hero-visual reveal" id="mascotStage">
+            <!-- 4-Point Chrome Sparkle -->
+            <svg class="chrome-star" viewBox="0 0 80 110" fill="none" aria-hidden="true">
+              <path d="M40 0C42 36 47 49 80 55C47 61 42 74 40 110C38 74 33 61 0 55C33 49 38 36 40 0Z" fill="url(#chromeStarGrad)"/>
+              <defs>
+                <linearGradient id="chromeStarGrad" x1="10" y1="10" x2="70" y2="100" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF"/>
+                  <stop offset="0.4" stop-color="#C6B2FF"/>
+                  <stop offset="0.7" stop-color="#3B256B"/>
+                  <stop offset="1" stop-color="#E9DFFF"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Swirling Iridescent Orb -->
+            <div class="iridescent-orb" aria-hidden="true"></div>
+
+            <!-- Interactive IGNIX Mascot (Exact 3D-Shaded Match) -->
+            <div class="ignix-wrapper" id="ignixMascot" role="button" tabindex="0" aria-label="Ignix mascot - click for quick event pitch or ask a question">
+              <div class="ignix-speech" id="ignixSpeech">
+                <span class="speech-dot"></span>
+                <span id="ignixSpeechText">4 months of visibility · 1,140 finalists! Click me ✨</span>
+                <button type="button" class="speech-ask-link" id="heroAskIgnixBtn">Ask Qs →</button>
+              </div>
+
+              <svg class="ignix-svg" viewBox="0 0 280 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <!-- 3D Matte Lavender-White Shell Shading -->
+                  <radialGradient id="ignixShell" cx="58%" cy="28%" r="72%">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="48%" stop-color="#ECE5FF"/>
+                    <stop offset="82%" stop-color="#CFC2F2"/>
+                    <stop offset="100%" stop-color="#A895DA"/>
+                  </radialGradient>
+                  <radialGradient id="ignixLimb" cx="40%" cy="30%" r="70%">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="65%" stop-color="#E4DAFA"/>
+                    <stop offset="100%" stop-color="#B09EE0"/>
+                  </radialGradient>
+                  <!-- Glossy Black Visor -->
+                  <linearGradient id="ignixVisor" x1="80" y1="68" x2="195" y2="155" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#1A0E2E"/>
+                    <stop offset="55%" stop-color="#090414"/>
+                    <stop offset="100%" stop-color="#030108"/>
+                  </linearGradient>
+                  <!-- Matte Charcoal-Black Hoodie -->
+                  <linearGradient id="ignixHoodie" x1="95" y1="150" x2="185" y2="255" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#292634"/>
+                    <stop offset="50%" stop-color="#17151F"/>
+                    <stop offset="100%" stop-color="#0B0910"/>
+                  </linearGradient>
+                  <!-- Royal Violet Headphone & Side Panel -->
+                  <linearGradient id="ignixPurple" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#7635FF"/>
+                    <stop offset="55%" stop-color="#531AE0"/>
+                    <stop offset="100%" stop-color="#2B097A"/>
+                  </linearGradient>
+                  <linearGradient id="ignixSpark" x1="0" y1="0" x2="0.4" y2="1">
+                    <stop offset="0%" stop-color="#7E4DFF"/>
+                    <stop offset="100%" stop-color="#3B10B8"/>
+                  </linearGradient>
+                  <filter id="ignixNeonGlow" x="-45%" y="-45%" width="190%" height="190%">
+                    <feGaussianBlur stdDeviation="4.5" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                  <filter id="ignixSoftShadow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#070214" flood-opacity="0.45"/>
+                  </filter>
+                </defs>
+
+                <!-- Floating Ground Shadow -->
+                <ellipse cx="138" cy="280" rx="56" ry="11" fill="#070214" opacity="0.55"/>
+
+                <!-- Two Floating 3D Purple Exclamation Wedges (Top Right) -->
+                <g class="ignix-sparks">
+                  <path d="M214 18C216 14 222 14 227 17L232 21C235 24 234 29 229 33L216 45C213 47 209 45 209 41L214 18Z" fill="url(#ignixSpark)" stroke="#9C78FF" stroke-width="1.2"/>
+                  <path d="M236 42C241 38 247 40 250 45L252 49C253 53 250 57 245 58L226 60C222 60 220 56 223 53L236 42Z" fill="url(#ignixSpark)" stroke="#9C78FF" stroke-width="1.2"/>
+                </g>
+
+                <!-- Chunky Rounded Feet -->
+                <path d="M90 254C88 242 98 236 113 236C127 236 134 244 133 256C132 267 121 271 109 271C96 271 91 265 90 254Z" fill="url(#ignixLimb)" filter="url(#ignixSoftShadow)"/>
+                <path d="M139 256C138 244 145 236 159 236C174 236 184 242 182 254C181 265 175 271 162 271C150 271 140 267 139 256Z" fill="url(#ignixLimb)" filter="url(#ignixSoftShadow)"/>
+
+                <!-- Left Arm (Down-Outward Resting) -->
+                <g>
+                  <path d="M92 174C75 182 65 198 63 214L85 220C88 208 94 198 101 193Z" fill="url(#ignixHoodie)"/>
+                  <circle cx="71" cy="222" r="14.5" fill="url(#ignixLimb)" filter="url(#ignixSoftShadow)"/>
+                </g>
+
+                <!-- Right Arm (Raised Waving Happily!) -->
+                <g class="ignix-wave-arm">
+                  <path d="M180 174C198 168 214 152 217 136L194 132C191 143 184 152 174 158Z" fill="url(#ignixHoodie)"/>
+                  <ellipse cx="206" cy="124" rx="15" ry="13.5" transform="rotate(-15 206 124)" fill="url(#ignixLimb)" filter="url(#ignixSoftShadow)"/>
+                </g>
+
+                <!-- Black Hoodie Torso -->
+                <g filter="url(#ignixSoftShadow)">
+                  <path d="M92 166C92 154 108 148 138 148C168 148 184 154 184 166L193 236C194 245 184 251 170 251H104C90 251 81 245 82 236L92 166Z" fill="url(#ignixHoodie)"/>
+
+                  <!-- Signature Purple Side Panels + White Curved Piping -->
+                  <path d="M88 197C99 204 106 218 103 248L85 245C82 239 83 224 88 197Z" fill="url(#ignixPurple)"/>
+                  <path d="M89 197C100 205 107 219 104 249" stroke="#F5F0FF" stroke-width="2.6" stroke-linecap="round"/>
+
+                  <path d="M188 197C177 204 170 218 173 248L191 245C194 239 193 224 188 197Z" fill="url(#ignixPurple)"/>
+                  <path d="M187 197C176 205 169 219 172 249" stroke="#F5F0FF" stroke-width="2.6" stroke-linecap="round"/>
+
+                  <!-- Front Kangaroo Pocket -->
+                  <path d="M114 214H162L166 242H110L114 214Z" fill="#13111A" stroke="#2D293B" stroke-width="1.4"/>
+
+                  <!-- Thin Purple Chest Seam + Spaced I G N I X -->
+                  <line x1="94" y1="200" x2="182" y2="200" stroke="#7A42FF" stroke-width="1.3" opacity="0.85"/>
+                  <text x="138" y="191" text-anchor="middle" fill="#F8F5FF" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" letter-spacing="4.2">IGNIX</text>
+
+                  <!-- Cozy Hood Collar Fold & Drawstrings -->
+                  <path d="M98 162C115 174 161 174 178 162C176 151 160 146 138 146C116 146 100 151 98 162Z" fill="#23202E" stroke="#363246" stroke-width="1.2"/>
+                  <line x1="121" y1="168" x2="120" y2="179" stroke="#5D596B" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="120" cy="180" r="1.8" fill="#D5CCE8"/>
+                  <line x1="155" y1="168" x2="156" y2="179" stroke="#5D596B" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="156" cy="180" r="1.8" fill="#D5CCE8"/>
+                </g>
+
+                <!-- Tilted Head + Side Headphones (No Top Band!) -->
+                <g transform="rotate(-7.5 138 108)">
+                  <!-- Left Side Headphone Pod -->
+                  <rect x="40" y="84" width="22" height="52" rx="11" fill="url(#ignixPurple)"/>
+                  <rect x="36" y="92" width="14" height="36" rx="7" fill="#3B10B8"/>
+                  <rect x="38.5" y="96" width="5" height="28" rx="2.5" fill="#F5D9FF" filter="url(#ignixNeonGlow)"/>
+
+                  <!-- Right Side Headphone Pod -->
+                  <rect x="214" y="84" width="22" height="52" rx="11" fill="url(#ignixPurple)"/>
+                  <rect x="226" y="92" width="14" height="36" rx="7" fill="#3B10B8"/>
+                  <rect x="232.5" y="96" width="5" height="28" rx="2.5" fill="#F5D9FF" filter="url(#ignixNeonGlow)"/>
+
+                  <!-- Rounded 3D Squircle Head Shell -->
+                  <rect x="56" y="48" width="164" height="118" rx="50" fill="url(#ignixShell)" filter="url(#ignixSoftShadow)"/>
+
+                  <!-- Glossy Black Visor Screen -->
+                  <rect x="70" y="64" width="136" height="86" rx="36" fill="url(#ignixVisor)" stroke="#D9CEF8" stroke-width="1.2" stroke-opacity="0.35"/>
+
+                  <!-- Subtle Glass Reflection on Top-Right of Visor -->
+                  <path d="M150 71C172 71 190 77 196 92" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.22"/>
+
+                  <!-- Cute Neon Violet-Pink Cheek Blushes (// //) -->
+                  <g opacity="0.88">
+                    <rect x="86" y="121" width="4" height="9" rx="2" transform="rotate(24 86 121)" fill="#BA4CFF"/>
+                    <rect x="93" y="123" width="4" height="9" rx="2" transform="rotate(24 93 123)" fill="#BA4CFF"/>
+                    <rect x="176" y="121" width="4" height="9" rx="2" transform="rotate(24 176 121)" fill="#BA4CFF"/>
+                    <rect x="183" y="123" width="4" height="9" rx="2" transform="rotate(24 183 123)" fill="#BA4CFF"/>
+                  </g>
+
+                  <!-- Happy Glowing Arched Eyes (^ ^) -->
+                  <g class="ignix-eyes" id="ignixHeroEyes" filter="url(#ignixNeonGlow)">
+                    <path d="M93 111C98 94 118 94 123 111" stroke="#F8F0FF" stroke-width="6.5" stroke-linecap="round"/>
+                    <path d="M153 111C158 94 178 94 183 111" stroke="#F8F0FF" stroke-width="6.5" stroke-linecap="round"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <a href="#track-record" class="scroll-cue" aria-label="Scroll to explore">
+          <span>Scroll to explore the deck</span>
+          <div class="scroll-mouse"><span></span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: TRACK RECORD · 2026 (LUMINOUS LAVENDER)
+         ========================================================= -->
+    <section class="section-lavender" id="track-record">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>TRACK RECORD · 2026</span>
+            </div>
+            <span class="slide-num">02</span>
+          </div>
+
+          <h2 class="section-heading">
+            Two events. <span class="serif-italic text-violet">Proven success.</span>
+          </h2>
+
+          <div class="track-grid">
+            <!-- Event Visual Showcase Cards (crafted cleanly with authentic event data) -->
+            <div class="track-visual-stack">
+              <div class="showcase-card showcase-ignisia is-clickable" data-screen="ignisia-26" tabindex="0" role="button">
+                <span class="badge-pill">IGNISIA '26</span>
+                <div class="showcase-backdrop-text">
+                  <span class="mini-org">Department of Polytechnic &amp; Skill Development · MIT-WPU</span>
+                  <h4>Ignisia <span>24-Hour National AI Hackathon</span></h4>
+                  <p>Grand Finale · 3rd &amp; 4th April, 2026 · 1,600+ Participants</p>
+                </div>
+                <div class="showcase-footer-tags">
+                  <span>NVIDIA Guests</span>
+                  <span>Cybage Jurors</span>
+                  <span>SWE · CSI · IEEE</span>
+                </div>
+                <span class="card-open-cue">Open Case Study ↗</span>
+              </div>
+
+              <div class="showcase-card showcase-incubex is-clickable" data-screen="incubex-26" tabindex="0" role="button">
+                <span class="badge-pill">INCUBEX 2026</span>
+                <div class="showcase-backdrop-text">
+                  <span class="mini-org">MIT World Peace University · Campus Expo</span>
+                  <h4>INCUBEX <span>National Project Expo</span></h4>
+                  <p>400+ student innovators showcasing hardware, AI &amp; engineering builds</p>
+                </div>
+                <div class="showcase-footer-tags">
+                  <span>10 Industry Partners</span>
+                  <span>Live Campus Stalls</span>
+                </div>
+                <span class="card-open-cue">Open Case Study ↗</span>
+              </div>
+            </div>
+
+            <!-- Event Stat Columns -->
+            <div class="glass-panel-light stat-col is-clickable" data-screen="ignisia-26" tabindex="0" role="button">
+              <span class="col-label">IGNISIA '26</span>
+              <h3>National AI hackathon</h3>
+              <div class="big-stat">
+                <span class="counter" data-target="1600" data-suffix="+">0</span>
+                <span class="stat-caption">applicants</span>
+              </div>
+              <div class="big-stat">
+                <span class="counter" data-target="452">0</span>
+                <span class="stat-caption">teams</span>
+              </div>
+              <p class="col-footnote">Guests and industry experts from <strong>NVIDIA</strong> and <strong>Cybage</strong></p>
+              <span class="card-open-cue dark-cue">Explore Full Report ↗</span>
+            </div>
+
+            <div class="glass-panel-light stat-col is-clickable" data-screen="incubex-26" tabindex="0" role="button">
+              <span class="col-label">INCUBEX 2026</span>
+              <h3>National project expo</h3>
+              <div class="big-stat">
+                <span class="counter" data-target="400" data-suffix="+">0</span>
+                <span class="stat-caption">innovators</span>
+              </div>
+              <div class="big-stat">
+                <span class="counter" data-target="10">0</span>
+                <span class="stat-caption">sponsors and associations</span>
+              </div>
+              <p class="col-footnote">Backed by leading industry sponsors and international professional bodies</p>
+              <span class="card-open-cue dark-cue">Explore Full Report ↗</span>
+            </div>
+          </div>
+
+          <!-- Past Partners (Slide 11) -->
+          <div class="past-partners-block">
+            <div class="partners-header">
+              <div>
+                <div class="eyebrow eyebrow-dark">
+                  <span class="eyebrow-pill"></span>
+                  <span>PAST PARTNERS · INCUBEX 2026</span>
+                </div>
+                <p class="partners-sub">Backed by industry and professional bodies. Click any partner to view.</p>
+              </div>
+            </div>
+
+            <div class="partners-row">
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-auxipower"><small>Title Sponsor</small><strong>AUXIPOWER</strong></button>
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-unstop"><small>Powered By</small><strong>unstop</strong></button>
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-operforce"><small>Co-Powered By</small><strong>Operforce</strong></button>
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-ztudium"><small>Associate</small><strong>ztudium</strong></button>
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-aim"><small>Associate</small><strong>AIM Investments</strong></button>
+              <button type="button" class="partner-chip is-clickable" data-screen="partner-mindorbit"><small>Associate</small><strong>MindOrbit</strong></button>
+            </div>
+
+            <div class="partners-row associations-row">
+              <button type="button" class="partner-chip subtle is-clickable" data-screen="partner-iet"><small>In Association With</small><strong>IET</strong></button>
+              <button type="button" class="partner-chip subtle is-clickable" data-screen="partner-ieee"><small>In Association With</small><strong>IEEE MIT-WPU</strong></button>
+              <button type="button" class="partner-chip subtle is-clickable" data-screen="partner-iic"><small>Ministry of Education</small><strong>IIC</strong></button>
+              <button type="button" class="partner-chip subtle is-clickable" data-screen="partner-iste"><small>In Association With</small><strong>ISTE</strong></button>
+              <button type="button" class="partner-chip partner-cta-chip is-clickable" data-screen="tier-title">
+                <span class="serif-italic">Your brand here</span>
+                <small>Open Title Sponsor Screen →</small>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: THE OPPORTUNITY (DARK COSMIC VIOLET)
+         ========================================================= -->
+    <section class="section-dark opportunity-section" id="opportunity">
+      <div class="container">
+        <div class="eyebrow eyebrow-light reveal">
+          <span class="eyebrow-pill"></span>
+          <span>THE OPPORTUNITY</span>
+        </div>
+
+        <h2 class="section-heading heading-light reveal">
+          Meet the engineers<br />
+          <span class="serif-italic text-lavender">your industry will hire next.</span>
+        </h2>
+
+        <div class="opportunity-grid reveal">
+          <article class="glass-card-dark is-clickable" data-screen="opp-registrants" tabindex="0" role="button">
+            <div class="opp-number"><span class="counter" data-target="2500" data-suffix="+">0</span></div>
+            <div class="opp-label">students registering across India &amp; abroad</div>
+            <span class="card-open-cue">Open Breakdown ↗</span>
+          </article>
+
+          <article class="glass-card-dark highlight-border is-clickable" data-screen="opp-finalists" tabindex="0" role="button">
+            <div class="opp-number"><span class="counter" data-target="1140">0</span></div>
+            <div class="opp-label">finalists on campus (285 shortlisted teams)</div>
+            <span class="card-open-cue">Open Cohort View ↗</span>
+          </article>
+
+          <article class="glass-card-dark is-clickable" data-screen="hero-competitions" tabindex="0" role="button">
+            <div class="opp-number"><span class="counter" data-target="7">0</span></div>
+            <div class="opp-label">high-stakes competitions across 3 categories</div>
+            <span class="card-open-cue">View All 7 Tracks ↗</span>
+          </article>
+
+          <article class="glass-card-dark is-clickable" data-screen="opp-jurors" tabindex="0" role="button">
+            <div class="opp-number"><span class="counter" data-target="50">0</span></div>
+            <div class="opp-label">industry jurors &amp; expert mentors</div>
+            <span class="card-open-cue">Jury Seats Info ↗</span>
+          </article>
+
+          <article class="glass-card-dark is-clickable" data-screen="opp-campus-crowd" tabindex="0" role="button">
+            <div class="opp-number">1,000s</div>
+            <div class="opp-label">MIT-WPU students on campus both days</div>
+            <span class="card-open-cue">Campus Footfall ↗</span>
+          </article>
+        </div>
+
+        <div class="opportunity-strip reveal">
+          <button type="button" class="strip-item strip-btn is-clickable" data-screen="hero-dates">
+            <span class="strip-dot"></span>
+            <strong>2–3 April 2027</strong> · Grand Finale ↗
+          </button>
+          <button type="button" class="strip-item strip-btn is-clickable" data-screen="org-mitwpu">
+            <span class="strip-dot"></span>
+            <strong>Venue:</strong> Vyas Building, Atri Building &amp; Vivekananda Hall, MIT-WPU Campus, Pune ↗
+          </button>
+          <button type="button" class="strip-item strip-btn is-clickable" data-screen="hero-prizepool">
+            <span class="strip-dot"></span>
+            <strong>₹3,75,000</strong> Total Prize Pool ↗
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: 3 CATEGORIES · 7 COMPETITIONS + INDUSTRY MATCHER
+         ========================================================= -->
+    <section class="section-lavender" id="competitions">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>THE FEST &amp; COMPETITIONS</span>
+            </div>
+            <span class="slide-num">04 · 06</span>
+          </div>
+
+          <h2 class="section-heading">
+            3 categories. <span class="serif-italic text-violet">7 competitions.</span>
+          </h2>
+          <p class="section-lead">
+            Online Round 1 runs <strong>30 January – 10 February 2027</strong>, followed by the 2-day Grand Finale on campus. Filter by your industry to see which tracks fit your brand best:
+          </p>
+
+          <!-- 3 Category Pillars (Slide 4) -->
+          <div class="categories-trio">
+            <div class="cat-pillar cat-1 is-clickable" data-screen="cat-ignisia" tabindex="0" role="button">
+              <h3 class="serif-italic">Ignisia</h3>
+              <p class="cat-meta">2 competitions · 24 hours · Global</p>
+              <div class="cat-chips">
+                <span>Agentic AI Hackathon</span>
+                <span>FlagFall (CTF)</span>
+              </div>
+              <span class="card-open-cue">Open Category Screen ↗</span>
+            </div>
+
+            <div class="cat-pillar cat-2 is-clickable" data-screen="cat-technophilia" tabindex="0" role="button">
+              <h3 class="serif-italic">Technophilia</h3>
+              <p class="cat-meta">4 competitions · Saturday</p>
+              <div class="cat-chips">
+                <span>Abstra (Designverse)</span>
+                <span>RoboQuest</span>
+                <span>Syntrix</span>
+                <span>Buildcon</span>
+              </div>
+              <span class="card-open-cue">Open Category Screen ↗</span>
+            </div>
+
+            <div class="cat-pillar cat-3 is-clickable" data-screen="cat-innovision" tabindex="0" role="button">
+              <h3 class="serif-italic">Innovision</h3>
+              <p class="cat-meta">1 competition · Friday</p>
+              <div class="cat-chips">
+                <span>Project &amp; Poster Competition (Open + MIT-WPU Track)</span>
+              </div>
+              <span class="card-open-cue">Open Category Screen ↗</span>
+            </div>
+          </div>
+
+          <!-- Interactive Industry Matcher (Slide 6) -->
+          <div class="matcher-header">
+            <h3 class="matcher-title">
+              Align with the competitions <span class="serif-italic text-violet">that fit your business.</span>
+            </h3>
+            <div class="filter-pills" id="industryFilters" role="tablist" aria-label="Filter competitions by industry">
+              <button class="filter-pill active" data-filter="all" type="button">All Tracks</button>
+              <button class="filter-pill" data-filter="ai" type="button">AI / Cloud / SaaS</button>
+              <button class="filter-pill" data-filter="cyber" type="button">Cybersecurity</button>
+              <button class="filter-pill" data-filter="design" type="button">Product &amp; Design</button>
+              <button class="filter-pill" data-filter="robotics" type="button">Robotics &amp; Auto</button>
+              <button class="filter-pill" data-filter="electronics" type="button">Semiconductors &amp; IoT</button>
+              <button class="filter-pill" data-filter="civil" type="button">Infra &amp; Construction</button>
+              <button class="filter-pill" data-filter="rd" type="button">R&amp;D / Investors</button>
+            </div>
+          </div>
+
+          <div class="competitions-grid" id="competitionsGrid">
+            <article class="comp-card is-clickable" data-industry="ai" data-screen="comp-ai" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>Agentic AI Hackathon</h4>
+              <span class="comp-tag">24 Hours · Worldwide Open</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>AI, cloud, SaaS and developer tools</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="cyber" data-screen="comp-flagfall" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>FlagFall</h4>
+              <span class="comp-tag">24 Hours · Capture The Flag</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>Cybersecurity, InfoSec &amp; defense teams</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="design" data-screen="comp-abstra" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>Abstra <small class="alt-name">(Designverse)</small></h4>
+              <span class="comp-tag">Technophilia · Design</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>Product and design studios</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="robotics" data-screen="comp-roboquest" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>RoboQuest</h4>
+              <span class="comp-tag">Technophilia · Mechanical</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>Robotics, automotive, hardware</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="electronics" data-screen="comp-syntrix" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>Syntrix</h4>
+              <span class="comp-tag">Technophilia · Electronics</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>Electronics, semiconductors, IoT</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="civil" data-screen="comp-buildcon" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>Buildcon</h4>
+              <span class="comp-tag">Technophilia · Civil</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>Construction and infrastructure</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card is-clickable" data-industry="rd" data-screen="comp-innovision" tabindex="0" role="button">
+              <div class="comp-bar"></div>
+              <h4>Innovision</h4>
+              <span class="comp-tag">Open &amp; MIT-WPU Project Expo</span>
+              <div class="comp-ideal">
+                <small>IDEAL FOR</small>
+                <p>R&amp;D, IP, investors, incubators</p>
+              </div>
+              <span class="card-open-cue dark-cue">Explore Track ↗</span>
+            </article>
+
+            <article class="comp-card comp-cta-card is-clickable" data-screen="tier-track" tabindex="0" role="button">
+              <h4 class="serif-italic">Track Sponsors</h4>
+              <p>can name a prize in any competition — announced on stage &amp; printed on winners' certificates.</p>
+              <span class="inline-link">Open Track Sponsor Screen →</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: SIX REASONS TO PARTNER (LAVENDER)
+         ========================================================= -->
+    <section class="section-lavender reasons-section" id="why-partner">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>WHY PARTNER</span>
+            </div>
+            <span class="slide-num">05</span>
+          </div>
+
+          <h2 class="section-heading">
+            Six reasons to <span class="serif-italic text-violet">partner with us.</span>
+          </h2>
+
+          <div class="reasons-grid">
+            <article class="reason-card is-clickable" data-screen="reason-1" tabindex="0" role="button">
+              <span class="reason-num">01</span>
+              <h3>Talent pipeline</h3>
+              <p>Meet pre-screened finalists across AI, computing, electronics, mechanical, civil and design.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+
+            <article class="reason-card is-clickable" data-screen="reason-2" tabindex="0" role="button">
+              <span class="reason-num">02</span>
+              <h3>Product adoption</h3>
+              <p>Put your APIs, cloud credits, SDKs or hardware directly into hundreds of real student builds.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+
+            <article class="reason-card is-clickable" data-screen="reason-3" tabindex="0" role="button">
+              <span class="reason-num">03</span>
+              <h3>Problem ownership</h3>
+              <p>Set a real business or engineering challenge and watch 285 top teams engineer solutions.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+
+            <article class="reason-card is-clickable" data-screen="reason-4" tabindex="0" role="button">
+              <span class="reason-num">04</span>
+              <h3>Brand visibility</h3>
+              <p>Four continuous months of digital, campus and certificate visibility — from launch to finale.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+
+            <article class="reason-card is-clickable" data-screen="reason-5" tabindex="0" role="button">
+              <span class="reason-num">05</span>
+              <h3>Thought leadership</h3>
+              <p>Speaking slots on stage, jury seats alongside 50+ experts, and prizes named after your brand.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+
+            <article class="reason-card is-clickable" data-screen="reason-6" tabindex="0" role="button">
+              <span class="reason-num">06</span>
+              <h3>International reach</h3>
+              <p>Showcase your brand across colleges across India and MIT-WPU partner universities abroad.</p>
+              <span class="card-open-cue dark-cue">Open Details ↗</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: 4-MONTH BRAND PRESENCE TIMELINE (DARK VIOLET)
+         ========================================================= -->
+    <section class="section-dark timeline-section" id="timeline">
+      <div class="container">
+        <div class="eyebrow eyebrow-light reveal">
+          <span class="eyebrow-pill"></span>
+          <span>BRAND PRESENCE</span>
+        </div>
+
+        <h2 class="section-heading heading-light reveal">
+          Visible for <span class="serif-italic text-lavender">four months, not two days.</span>
+        </h2>
+
+        <div class="timeline-track reveal" id="timelineTrack">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <button class="timeline-node" data-phase="0" type="button">
+            <span class="node-dot"></span>
+            <span class="node-date">DECEMBER</span>
+            <strong class="serif-italic">Launch</strong>
+          </button>
+
+          <button class="timeline-node" data-phase="1" type="button">
+            <span class="node-dot"></span>
+            <span class="node-date">DEC – JAN</span>
+            <strong class="serif-italic">Registrations</strong>
+          </button>
+
+          <button class="timeline-node" data-phase="2" type="button">
+            <span class="node-dot"></span>
+            <span class="node-date">30 JAN – 10 FEB</span>
+            <strong class="serif-italic">Round 1</strong>
+          </button>
+
+          <button class="timeline-node active" data-phase="3" type="button">
+            <span class="node-dot"></span>
+            <span class="node-date">2 – 3 APRIL</span>
+            <strong class="serif-italic">Grand finale</strong>
+          </button>
+
+          <button class="timeline-node" data-phase="4" type="button">
+            <span class="node-dot"></span>
+            <span class="node-date">AFTER (2 WKS)</span>
+            <strong class="serif-italic">Impact report</strong>
+          </button>
+        </div>
+
+        <!-- Interactive Phase Detail Box -->
+        <div class="timeline-detail glass-card-dark reveal is-clickable" id="timelineDetail" tabindex="0" role="button">
+          <div class="detail-top-row">
+            <div class="detail-badge" id="phaseBadge">2–3 APRIL 2027 · ON CAMPUS</div>
+            <span class="card-open-cue">Open Full Phase Screen ↗</span>
+          </div>
+          <h3 id="phaseTitle">Grand Finale at MIT-WPU Pune</h3>
+          <p id="phaseDesc">
+            285 shortlisted teams (1,140 finalists) compete across Vyas Building, Atri Building, and Vivekananda Hall. Full stage branding, booth footfall, speaking slots, and named prizes announced live.
+          </p>
+        </div>
+
+        <div class="regular-updates-banner reveal">
+          <strong>Regular updates throughout.</strong> Partners receive milestone progress reports from launch in December right through to the post-event impact report.
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: ON CAMPUS & CAMPUS ACTIVITIES (LAVENDER)
+         ========================================================= -->
+    <section class="section-lavender" id="campus">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>ON CAMPUS EXPERIENCE</span>
+            </div>
+            <div class="view-toggle" role="tablist" aria-label="Campus experience view">
+              <button class="toggle-btn active" data-campus-tab="brand" type="button">At the Finale</button>
+              <button class="toggle-btn" data-campus-tab="crowd" type="button">Campus Buzz</button>
+            </div>
+          </div>
+
+          <div class="campus-panel active" id="campusBrand">
+            <h2 class="section-heading">
+              Your brand, <span class="serif-italic text-violet">at the finale.</span>
+            </h2>
+
+            <div class="campus-split">
+              <div class="campus-visual-card is-clickable" data-screen="campus-stage" tabindex="0" role="button">
+                <div class="campus-tag">Vyas · Atri · Vivekananda Hall</div>
+                <div class="campus-mockup">
+                  <div class="mockup-stage">
+                    <span>MAIN STAGE BACKDROP</span>
+                    <strong>MIT-WPU Ignisia 2027</strong>
+                    <small>presented by <em id="campusPreviewBrand">[Your Brand]</em></small>
+                  </div>
+                  <div class="mockup-booths">
+                    <div>Booth Zone<br /><small>Both Days</small></div>
+                    <div>Hiring Desk<br /><small>Finalist Interviews</small></div>
+                    <div>Winners' Certs<br /><small>Named Prize</small></div>
+                  </div>
+                </div>
+                <span class="card-open-cue">Open Venue &amp; Stage Blueprint ↗</span>
+              </div>
+
+              <div class="campus-cards-grid">
+                <div class="mini-glass-card is-clickable" data-screen="campus-stage" tabindex="0" role="button">
+                  <h4>Stage and backdrop</h4>
+                  <p>Inauguration and valedictory ceremonies</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-booth" tabindex="0" role="button">
+                  <h4>Booth</h4>
+                  <p>Premium campus stall on both days</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-named-prize" tabindex="0" role="button">
+                  <h4>Named prize</h4>
+                  <p>Announced on stage &amp; printed on certificates</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-creatives" tabindex="0" role="button">
+                  <h4>Logo on all creatives</h4>
+                  <p>Banners, standees, kits, website &amp; certificates</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-speaking" tabindex="0" role="button">
+                  <h4>Speaking slot</h4>
+                  <p>Title Sponsor guest-of-honour address</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-digital" tabindex="0" role="button">
+                  <h4>Digital promotion</h4>
+                  <p>Dedicated posts across website &amp; social media</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="campus-panel" id="campusCrowd">
+            <h2 class="section-heading">
+              Thousands of students. <span class="serif-italic text-violet">One big audience.</span>
+            </h2>
+
+            <div class="campus-split">
+              <div class="campus-visual-card buzz-card is-clickable" data-screen="hero-dates" tabindex="0" role="button">
+                <div class="campus-tag">MIT-WPU Campus Atmosphere</div>
+                <div class="buzz-schedule">
+                  <div class="buzz-slot">
+                    <span>FRIDAY 2 APRIL</span>
+                    <strong>5:00 – 9:30 PM</strong>
+                    <small>Evening campus fest, Innovision demos &amp; Hackathon kick-off</small>
+                  </div>
+                  <div class="buzz-slot">
+                    <span>SATURDAY 3 APRIL</span>
+                    <strong>11:00 AM – 5:00 PM</strong>
+                    <small>Technophilia finals, club stalls, games &amp; Valedictory</small>
+                  </div>
+                </div>
+                <span class="card-open-cue">Open Full Schedule Screen ↗</span>
+              </div>
+
+              <div class="campus-cards-grid">
+                <div class="mini-glass-card is-clickable" data-screen="opp-campus-crowd" tabindex="0" role="button">
+                  <h4>Thousands of students</h4>
+                  <p>MIT-WPU students from every school, on campus both days</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-clubs" tabindex="0" role="button">
+                  <h4>Club stalls</h4>
+                  <p>Student clubs across campus driving massive organic footfall</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-games" tabindex="0" role="button">
+                  <h4>Games, food and demos</h4>
+                  <p>Contests, performances and live project demos all day</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+                <div class="mini-glass-card is-clickable" data-screen="campus-booth" tabindex="0" role="button">
+                  <h4>Your stall, at the centre</h4>
+                  <p>Sponsor stalls and hiring desks positioned right next to the action</p>
+                  <span class="card-open-cue dark-cue">Explore ↗</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: PARTNERSHIP TIERS & INTERACTIVE CONFIGURATOR
+         ========================================================= -->
+    <section class="section-lavender" id="tiers">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>PARTNERSHIP TIERS</span>
+            </div>
+            <span class="slide-num">10</span>
+          </div>
+
+          <h2 class="section-heading">
+            Choose your <span class="serif-italic text-violet">partnership.</span>
+          </h2>
+          <p class="section-lead">
+            Each tier includes all benefits of the tiers below it. Click any tier column to customize below, or open any tier's full-screen dossier:
+          </p>
+
+          <div class="tier-quick-screens">
+            <button type="button" class="tier-screen-pill" data-screen="tier-title">Title Sponsor (₹3,00,000) ↗</button>
+            <button type="button" class="tier-screen-pill" data-screen="tier-stage">Stage Partner (from ₹2,00,000) ↗</button>
+            <button type="button" class="tier-screen-pill" data-screen="tier-track">Track Sponsor (from ₹75,000) ↗</button>
+            <button type="button" class="tier-screen-pill" data-screen="tier-booth">Booth Partner (from ₹55,000) ↗</button>
+            <button type="button" class="tier-screen-pill" data-screen="tier-digital">Digital Partner (₹25,000) ↗</button>
+          </div>
+
+          <!-- Interactive Tier Matrix (Matches Slide 10 + Proposal Pricing) -->
+          <div class="tier-matrix-wrap">
+            <table class="tier-matrix" id="tierMatrix">
+              <thead>
+                <tr>
+                  <th scope="col" class="feature-col">Deliverable</th>
+                  <th scope="col" class="tier-col is-featured is-selected" data-tier="title">
+                    <span class="tier-badge">EXCLUSIVE · 1 SLOT</span>
+                    <strong>Title Sponsor</strong>
+                    <span class="tier-price">₹3,00,000</span>
+                    <small>Presented by [You]</small>
+                  </th>
+                  <th scope="col" class="tier-col" data-tier="stage">
+                    <span class="tier-badge">ON STAGE</span>
+                    <strong>Stage Partner</strong>
+                    <span class="tier-price">from ₹2,00,000</span>
+                    <small>Guest at Ceremony</small>
+                  </th>
+                  <th scope="col" class="tier-col" data-tier="track">
+                    <span class="tier-badge">NAMED PRIZE</span>
+                    <strong>Track Sponsor</strong>
+                    <span class="tier-price">from ₹75,000</span>
+                    <small>Own a Competition</small>
+                  </th>
+                  <th scope="col" class="tier-col" data-tier="booth">
+                    <span class="tier-badge">ON CAMPUS</span>
+                    <strong>Booth Partner</strong>
+                    <span class="tier-price">from ₹55,000</span>
+                    <small>Product &amp; Hiring</small>
+                  </th>
+                  <th scope="col" class="tier-col" data-tier="digital">
+                    <span class="tier-badge">ONLINE</span>
+                    <strong>Digital Partner</strong>
+                    <span class="tier-price">₹25,000</span>
+                    <small>4-Month Reach</small>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Exclusive title ("presented by [Sponsor]")</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="dash">–</span></td>
+                  <td data-tier="track"><span class="dash">–</span></td>
+                  <td data-tier="booth"><span class="dash">–</span></td>
+                  <td data-tier="digital"><span class="dash">–</span></td>
+                </tr>
+                <tr>
+                  <td>On stage as guest (Inauguration / Valedictory)</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="check">✓</span></td>
+                  <td data-tier="track"><span class="dash">–</span></td>
+                  <td data-tier="booth"><span class="dash">–</span></td>
+                  <td data-tier="digital"><span class="dash">–</span></td>
+                </tr>
+                <tr>
+                  <td>Prize named after your brand</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="check">✓</span></td>
+                  <td data-tier="track"><span class="check">✓</span></td>
+                  <td data-tier="booth"><span class="dash">–</span></td>
+                  <td data-tier="digital"><span class="dash">–</span></td>
+                </tr>
+                <tr>
+                  <td>Logo on all creatives (backdrops, kits, certs)</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="check">✓</span></td>
+                  <td data-tier="track"><span class="check">✓</span></td>
+                  <td data-tier="booth"><span class="dash">–</span></td>
+                  <td data-tier="digital"><span class="dash">–</span></td>
+                </tr>
+                <tr>
+                  <td>Booth on campus (both days)</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="check">✓</span></td>
+                  <td data-tier="track"><span class="check">✓</span></td>
+                  <td data-tier="booth"><span class="check">✓</span></td>
+                  <td data-tier="digital"><span class="dash">–</span></td>
+                </tr>
+                <tr>
+                  <td>Digital promotion (website &amp; social campaign)</td>
+                  <td data-tier="title" class="is-featured is-selected"><span class="check">✓</span></td>
+                  <td data-tier="stage"><span class="check">✓</span></td>
+                  <td data-tier="track"><span class="check">✓</span></td>
+                  <td data-tier="booth"><span class="check">✓</span></td>
+                  <td data-tier="digital"><span class="check">✓</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Interactive Package Configurator -->
+          <div class="configurator-card" id="packageConfigurator">
+            <div class="config-left">
+              <div class="eyebrow eyebrow-dark">
+                <span class="eyebrow-pill"></span>
+                <span>INTERACTIVE PACKAGE BUILDER</span>
+              </div>
+              <h3>Customize your <span class="serif-italic text-violet" id="selectedTierHeading">Title Sponsor</span> package</h3>
+              <p class="config-sub" id="selectedTierDetails">
+                Exclusive naming rights: "MIT-WPU International Tech Fest – Ignisia 2027, presented by [Your Brand]". Guest of honour with speaking slot, XL logo on all creatives &amp; participant kits, premium booth &amp; full 4-month digital campaign.
+              </p>
+
+              <div class="config-controls">
+                <div class="control-group">
+                  <label for="brandNameInput">Preview your brand name live:</label>
+                  <input type="text" id="brandNameInput" placeholder="e.g. Acme Cloud AI" maxlength="32" />
+                </div>
+
+                <div class="control-group" id="trackPickerGroup" style="display: none;">
+                  <label for="namedTrackSelect">Choose competition for your Named Prize:</label>
+                  <select id="namedTrackSelect">
+                    <option value="Agentic AI Hackathon">Agentic AI Hackathon</option>
+                    <option value="FlagFall (CTF)">FlagFall (CTF)</option>
+                    <option value="Abstra (Designverse)">Abstra (Designverse)</option>
+                    <option value="RoboQuest">RoboQuest</option>
+                    <option value="Syntrix">Syntrix</option>
+                    <option value="Buildcon">Buildcon</option>
+                    <option value="Innovision Project Expo">Innovision Project Expo</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="addons-wrap">
+                <span class="addons-label">Add-ons on request (can be added to any package):</span>
+                <div class="addons-pills" id="addonPills">
+                  <button type="button" class="addon-pill" data-addon="Jury Seats">+ Jury Seats</button>
+                  <button type="button" class="addon-pill" data-addon="Problem Statements">+ Problem Statement</button>
+                  <button type="button" class="addon-pill" data-addon="Hiring Desk">+ Hiring Desk</button>
+                  <button type="button" class="addon-pill" data-addon="Finalist CV Book (with consent)">+ Finalist CV Book</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="config-right">
+              <div class="live-preview-ticket">
+                <div class="ticket-top">
+                  <span class="ticket-tag" id="ticketTierTag">TITLE SPONSOR · EXCLUSIVE</span>
+                  <strong class="ticket-price" id="ticketPrice">₹3,00,000</strong>
+                </div>
+                <div class="ticket-brand-preview">
+                  <small>CERTIFICATE &amp; STAGE PREVIEW</small>
+                  <p id="ticketPreviewLine">
+                    MIT-WPU Ignisia 2027, presented by <strong>[Your Brand]</strong>
+                  </p>
+                </div>
+                <div class="ticket-addons-summary" id="ticketAddonsSummary">
+                  <span>Add-ons:</span> None selected yet
+                </div>
+                <div class="ticket-action-stack">
+                  <button type="button" class="btn btn-primary btn-full" id="lockPackageBtn">
+                    Request This Package →
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-full btn-ticket-screen" id="openSelectedTierScreenBtn">
+                    Open Full Tier Screen ↗
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 9: IN-KIND SUPPORT & MEASURED OUTCOMES (LAVENDER)
+         ========================================================= -->
+    <section class="section-lavender" id="in-kind">
+      <div class="container">
+        <div class="lavender-frame reveal">
+          <div class="frame-header">
+            <div class="eyebrow eyebrow-dark">
+              <span class="eyebrow-pill"></span>
+              <span>MORE WAYS TO SPONSOR</span>
+            </div>
+            <span class="slide-num">12</span>
+          </div>
+
+          <h2 class="section-heading">
+            Support in kind. <span class="serif-italic text-violet">Get measured results.</span>
+          </h2>
+
+          <div class="inkind-layout">
+            <div class="inkind-grid">
+              <div class="mini-glass-card is-clickable" data-screen="inkind-cloud" tabindex="0" role="button">
+                <h4>Cloud credits and APIs</h4>
+                <p>Power every AI &amp; software build across 24 hours</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+              <div class="mini-glass-card is-clickable" data-screen="inkind-prizes" tabindex="0" role="button">
+                <h4>Prizes and vouchers</h4>
+                <p>Reward top teams across the ₹3,75,000 pool</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+              <div class="mini-glass-card is-clickable" data-screen="inkind-hardware" tabindex="0" role="button">
+                <h4>Hardware</h4>
+                <p>Components, boards &amp; kits for builders</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+              <div class="mini-glass-card is-clickable" data-screen="inkind-kits" tabindex="0" role="button">
+                <h4>Kits and merchandise</h4>
+                <p>Co-branded kits for 1,140 campus finalists</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+              <div class="mini-glass-card is-clickable" data-screen="inkind-media" tabindex="0" role="button">
+                <h4>Media and community</h4>
+                <p>Amplify reach across student &amp; tech networks</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+              <div class="mini-glass-card is-clickable" data-screen="inkind-internships" tabindex="0" role="button">
+                <h4>Internships</h4>
+                <p>Fast-track interviews &amp; offers for top performers</p>
+                <span class="card-open-cue dark-cue">Open Details ↗</span>
+              </div>
+            </div>
+
+            <aside class="outcomes-card is-clickable" data-screen="outcomes-report" tabindex="0" role="button">
+              <span class="outcomes-eyebrow">MEASURED OUTCOMES</span>
+              <h3 class="serif-italic">Your impact report,<br />within 2 weeks.</h3>
+
+              <ul class="outcomes-list">
+                <li><span class="check-dot">✓</span> Reach and footfall metrics</li>
+                <li><span class="check-dot">✓</span> High-res photos &amp; aftermovie video</li>
+                <li><span class="check-dot">✓</span> Social media analytics</li>
+                <li><span class="check-dot">✓</span> Finalist CV book (shared with consent)</li>
+              </ul>
+
+              <span class="card-open-cue">Inspect Sample Impact Report ↗</span>
+
+              <div class="trophy-badge" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M20 14H44V28C44 35 38.6 40 32 40C25.4 40 20 35 20 28V14Z" fill="url(#goldGrad)"/>
+                  <path d="M20 18H13C13 26 16 30 20 31M44 18H51C51 26 48 30 44 31" stroke="#FCD34D" stroke-width="3.5" stroke-linecap="round"/>
+                  <rect x="29" y="40" width="6" height="10" fill="#F59E0B"/>
+                  <rect x="21" y="50" width="22" height="6" rx="2" fill="url(#goldGrad)"/>
+                  <defs>
+                    <linearGradient id="goldGrad" x1="20" y1="14" x2="44" y2="56" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#FEF08A"/>
+                      <stop offset="0.5" stop-color="#F59E0B"/>
+                      <stop offset="1" stop-color="#B45309"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Terms & Leadership Accordion -->
+          <details class="terms-accordion">
+            <summary>
+              <span>Terms &amp; Conditions &amp; Organising Leadership</span>
+              <span class="accordion-icon">+</span>
+            </summary>
+            <div class="terms-content">
+              <ol class="terms-list">
+                <li><strong>Booth Allocation:</strong> Booth space is allocated by the organising committee based on availability and the venue layout.</li>
+                <li><strong>Branding:</strong> Sponsors bring their own booth materials. Brand assets must reach the organising committee by the communicated deadline to appear in printed materials.</li>
+                <li><strong>Payment Terms:</strong> Sponsorship fees must be paid in full before the agreed deadline, through the payment channel specified by MIT-WPU.</li>
+                <li><strong>Liability:</strong> The organising committee is not responsible for loss, theft or damage to sponsor property.</li>
+                <li><strong>Use of Name and Logo:</strong> Sponsors permit event-related use of their approved brand assets and may use the event name for agreed promotion.</li>
+                <li><strong>Conduct and Data:</strong> Sponsor representatives must follow campus rules. Participant data is shared only with consent and must not be misused.</li>
+                <li><strong>Amendments:</strong> Changes to these terms must be agreed in writing in the final MOU.</li>
+              </ol>
+
+              <div class="leadership-row">
+                <div><strong>Vivaan Mathur</strong><span>President, Ignisia Club</span></div>
+                <div><strong>Dr. Jyoti Mante (Khurpade)</strong><span>Programme Head, CSE &amp; AIDS · Dept. of Polytechnic &amp; Skill Development</span></div>
+                <div><strong>Dr. Nitin Khedkar</strong><span>Director, Polytechnic · Dean, Integrated Education &amp; Upskilling, MIT-WPU Pune</span></div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 10: FINAL CTA & PARTNER CONTACT (DARK VIOLET)
+         ========================================================= -->
+    <section class="section-dark cta-section" id="contact">
+      <canvas class="silk-canvas" id="footerCanvas" aria-hidden="true"></canvas>
+      <div class="container cta-container">
+        <div class="eyebrow eyebrow-light reveal">
+          <span class="eyebrow-pill"></span>
+          <span>LET'S TALK</span>
+        </div>
+
+        <h2 class="cta-heading reveal">
+          Partner with<br />
+          <span class="serif-italic gradient-title">Ignisia 2027.</span>
+        </h2>
+
+        <div class="contact-cards reveal">
+          <div class="contact-card">
+            <span class="contact-label">SPONSORSHIP LEAD</span>
+            <strong>Ansh Thakare</strong>
+            <a href="tel:+919226139414" class="contact-value">+91 92261 39414</a>
+            <div class="contact-actions">
+              <button class="chip-action copy-btn" data-copy="+91 92261 39414" type="button">Copy Number</button>
+              <a class="chip-action" href="https://wa.me/919226139414?text=Hi%20Ansh%2C%20we%20are%20interested%20in%20sponsoring%20MIT-WPU%20Ignisia%202027." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">EMAIL</span>
+            <strong>Official Sponsorship Desk</strong>
+            <a href="mailto:tanviyedake2@gmail.com" class="contact-value">tanviyedake2@gmail.com</a>
+            <div class="contact-actions">
+              <button class="chip-action copy-btn" data-copy="tanviyedake2@gmail.com" type="button">Copy Email</button>
+              <a class="chip-action" href="mailto:tanviyedake2@gmail.com?subject=Ignisia%202027%20Sponsorship%20Inquiry">Send Email</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-label">FOLLOW</span>
+            <strong>Ignisia Club · MIT-WPU</strong>
+            <span class="contact-value">Instagram @ignisiamit</span>
+            <div class="contact-actions">
+              <a class="chip-action" href="https://instagram.com/ignisiamit" target="_blank" rel="noopener noreferrer">@ignisiamit</a>
+              <a class="chip-action" href="https://ignisia.tech" target="_blank" rel="noopener noreferrer">ignisia.tech</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-logos reveal">
+          <div class="footer-brand-pair">
+            <img src="assets/ignisia-logo.png" onerror="this.onerror=null;this.src='ignisia-logo.png';" alt="Ignisia Logo" class="footer-ignisia-logo" />
+            <div>
+              <strong>Ignisia Club</strong>
+              <small>Think · Build · Evolve</small>
+            </div>
+          </div>
+          <div class="uni-badge uni-logo-pill footer-mit-pill">
+            <img
+              src="assets/mitwpu-logo.png"
+              onerror="this.onerror=null;this.src='mitwpu-logo.png';"
+              alt="Dr. Vishwanath Karad MIT World Peace University, Pune"
+              class="mitwpu-logo-img"
+            />
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>MIT-WPU International Tech Fest – Ignisia 2027 · 2–3 April 2027 · Pune</span>
+          <span>Department of Polytechnic &amp; Skill Development · Ignisia Club</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Deck Navigator (visible in Slide View mode) -->
+  <div class="deck-nav-bar" id="deckNavBar" hidden>
+    <button type="button" class="deck-nav-btn" id="deckPrevBtn" aria-label="Previous Screen">← Prev</button>
+    <div class="deck-nav-status">
+      <span class="deck-counter" id="deckCounter">01 / 10</span>
+      <strong class="deck-title" id="deckCurrentTitle">Hero Overview</strong>
+    </div>
+    <button type="button" class="deck-nav-btn" id="deckNextBtn" aria-label="Next Screen">Next →</button>
+  </div>
+
+  <!-- Full-Screen Sub-View Overlay (Opens another whole screen when anything is clicked) -->
+  <section class="screen-overlay" id="screenOverlay" role="dialog" aria-modal="true" aria-labelledby="screenTitle" hidden>
+    <div class="screen-topbar">
+      <button type="button" class="screen-back-btn" id="screenBackBtn">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M12.5 8H3.5M3.5 8L7.5 4M3.5 8L7.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Back</span>
+      </button>
+
+      <div class="screen-breadcrumb" id="screenBreadcrumb">IGNISIA 2027 · SCREEN</div>
+
+      <div class="screen-pager">
+        <button type="button" class="screen-pager-btn" id="screenPrevBtn" title="Previous screen">← Prev</button>
+        <button type="button" class="screen-pager-btn" id="screenNextBtn" title="Next screen">Next →</button>
+      </div>
+    </div>
+
+    <div class="screen-body" id="screenBody">
+      <!-- Populated dynamically via script.js -->
+    </div>
+  </section>
+
+  <!-- Partnership Concierge Modal -->
+  <div class="modal-overlay" id="conciergeModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close modal">✕</button>
+      <div class="eyebrow eyebrow-dark">
+        <span class="eyebrow-pill"></span>
+        <span>PARTNERSHIP BRIEF</span>
+      </div>
+      <h3 id="modalTitle">Lock in your <span class="serif-italic text-violet">Ignisia 2027</span> inquiry</h3>
+      <p class="modal-sub">Generate a pre-filled sponsorship email or copy your custom brief to message Ansh directly.</p>
+
+      <form id="conciergeForm" class="modal-form">
+        <div class="form-row">
+          <label for="orgInput">Company / Organisation Name</label>
+          <input type="text" id="orgInput" required placeholder="e.g. Acme Robotics Pvt. Ltd." />
+        </div>
+        <div class="form-row">
+          <label for="contactPersonInput">Your Name &amp; Role</label>
+          <input type="text" id="contactPersonInput" required placeholder="e.g. Priya Sharma, Head of Developer Relations" />
+        </div>
+        <div class="form-row">
+          <label for="tierSelectInput">Preferred Tier / Support</label>
+          <select id="tierSelectInput">
+            <option value="Title Sponsor (₹3,00,000 - Exclusive)">Title Sponsor (₹3,00,000 - Exclusive)</option>
+            <option value="Stage Partner (from ₹2,00,000)">Stage Partner (from ₹2,00,000)</option>
+            <option value="Track Sponsor (from ₹75,000)">Track Sponsor (from ₹75,000)</option>
+            <option value="Booth Partner (from ₹55,000)">Booth Partner (from ₹55,000)</option>
+            <option value="Digital Partner (₹25,000)">Digital Partner (₹25,000)</option>
+            <option value="In-Kind Partner">In-Kind Partner (Cloud / Hardware / Prizes / Kits)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="notesInput">Add-ons / Goals</label>
+          <textarea id="notesInput" rows="3" placeholder="Jury seats, hiring desk, problem statement, or custom requirements..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Open Email Draft</button>
+          <button type="button" class="btn btn-outline" id="copyBriefBtn">Copy Brief for WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Bottom-Right Corner IGNIX Q&A Button & Drawer -->
+  <div class="ignix-corner-dock" id="ignixCornerDock">
+    <div class="ignix-chat-panel" id="ignixChatPanel" role="dialog" aria-label="Ask Ignix Sponsorship Assistant" hidden>
+      <div class="chat-panel-header">
+        <div class="chat-header-id">
+          <!-- Mini IGNIX Head Avatar -->
+          <svg class="mini-ignix-avatar" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+            <g transform="rotate(-6 32 28)">
+              <rect x="5" y="18" width="8" height="20" rx="4" fill="#531AE0"/>
+              <rect x="51" y="18" width="8" height="20" rx="4" fill="#531AE0"/>
+              <rect x="10" y="9" width="44" height="36" rx="16" fill="#F2ECFF"/>
+              <rect x="15" y="14" width="34" height="26" rx="11" fill="#0B0518"/>
+              <path d="M21 28C22.5 23 27.5 23 29 28" stroke="#F8F0FF" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M35 28C36.5 23 41.5 23 43 28" stroke="#F8F0FF" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="21" cy="33" r="1.5" fill="#BA4CFF"/>
+              <circle cx="43" cy="33" r="1.5" fill="#BA4CFF"/>
+            </g>
+          </svg>
+          <div>
+            <strong>IGNIX · Sponsor Guide</strong>
+            <small><span class="online-dot"></span> Instant answers on Ignisia 2027</small>
+          </div>
+        </div>
+        <button type="button" class="chat-close-btn" id="closeChatBtn" aria-label="Close Ask Ignix">✕</button>
+      </div>
+
+      <div class="chat-messages" id="ignixChatMessages">
+        <div class="chat-msg bot">
+          Hey! I'm <strong>IGNIX</strong> 👋 Ask me anything about sponsoring <strong>Ignisia 2027</strong> (tiers, pricing, audience, tracks, in-kind options, or how to partner).
+        </div>
+      </div>
+
+      <div class="chat-quick-chips" id="ignixQuickChips">
+        <button type="button" data-q="What are the sponsorship tiers and pricing?">Tiers &amp; Pricing</button>
+        <button type="button" data-q="When is Ignisia 2027 and where is the venue?">Dates &amp; Venue</button>
+        <button type="button" data-q="Which 7 competitions can we sponsor?">7 Competitions</button>
+        <button type="button" data-q="How does in-kind sponsorship work?">In-Kind Support</button>
+        <button type="button" data-q="I have a custom question for Ansh Thakare">Talk to Ansh</button>
+      </div>
+
+      <form class="chat-input-row" id="ignixChatForm">
+        <input
+          type="text"
+          id="ignixChatInput"
+          placeholder="Ask about pricing, tracks, CV book..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="chat-send-btn" aria-label="Send question">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M2 8L14 2L10 14L8 9L2 8Z" fill="currentColor"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <button type="button" class="ignix-fab" id="ignixFabBtn" aria-expanded="false" aria-controls="ignixChatPanel">
+      <span class="fab-avatar-wrap">
+        <svg class="fab-ignix-svg" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <g transform="rotate(-7 32 28)">
+            <rect x="4" y="18" width="9" height="20" rx="4.5" fill="#7038FF"/>
+            <rect x="51" y="18" width="9" height="20" rx="4.5" fill="#7038FF"/>
+            <rect x="10" y="9" width="44" height="36" rx="16" fill="#F4EEFF"/>
+            <rect x="15" y="14" width="34" height="26" rx="11" fill="#0B0518"/>
+            <path d="M21 28C22.5 23 27.5 23 29 28" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+            <path d="M35 28C36.5 23 41.5 23 43 28" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="21" cy="33" r="1.6" fill="#C457FF"/>
+            <circle cx="43" cy="33" r="1.6" fill="#C457FF"/>
+          </g>
+        </svg>
+        <span class="fab-online-ping"></span>
+      </span>
+      <span class="fab-label">Ask Ignix</span>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Self-Hosted Custom Image Cursor (no third-party watermark) -->
+  <img
+    id="customCursor"
+    class="custom-cursor"
+    src="cursor.png"
+    onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='assets/cursor.png';}"
+    alt=""
+    aria-hidden="true"
+  />
+
+  <script src="script.js"></script>
+</body>
+</html>
